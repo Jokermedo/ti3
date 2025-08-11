@@ -1,0 +1,11 @@
+// TelegramAI Pro - Advanced AI-Powered Platform Schema
+// Comprehensive database schema for AI-powered Telegram member transfer platform
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
